@@ -30,7 +30,7 @@ export default function Home() {
 			className="text-sm mt-10 flex flex-col gap-10 max-w-2xl"
 			style={"view-transition-name: homepage"}
 		>
-			<SEO title="Senior Software Engineer & App Builder" />
+			<SEO title="Web Developer & App Builder" />
 
 			{/* Header */}
 			<section className={"relative"}>
@@ -42,14 +42,14 @@ export default function Home() {
 								Triston Armstrong
 							</h1>
 							<div className="flex gap-2 text-gray-500 z-10">
-								<span>Senior Software Engineer</span>
+								<span>Web Developer</span>
 								<span>·</span>
 								<span>Utah, USA</span>
 							</div>
 						</div>
 					</div>
 					<p className="text-gray-300 mt-2 max-w-lg leading-relaxed text-justify">
-						I am a Senior Software Engineer with over{" "}
+						I am a Web Developer with over{" "}
 						<span
 							className="yearthing text-yellow-500 cursor-help"
 							title="I started programming professionally in year 2019"

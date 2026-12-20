@@ -40,7 +40,7 @@ export function SEO({
 	const siteName = "Triston Armstrong";
 	const fullTitle = title ? `${title} | ${siteName}` : siteName;
 	const defaultDescription =
-		"Senior Software Engineer, father, and husband with a passion for building utility apps and automating the boring stuff.";
+		"Web Developer, father, and husband with a passion for building utility apps and automating the boring stuff.";
 	const metaDescription = description || defaultDescription;
 	const siteUrl = "https://tristonarmstrong.com";
 	const fullUrl = url ? `${siteUrl}${url}` : siteUrl;
@@ -80,7 +80,7 @@ export function SEO({
 					<meta property="og:image:height" content="630" />,
 					<meta
 						property="og:image:alt"
-						content="Triston Armstrong, Senior Software Engineer, father, husband, and builder of utility apps."
+						content="Triston Armstrong, Web Developer, father, husband, and builder of utility apps."
 					/>,
 				]
 			: []),
@@ -99,7 +99,7 @@ export function SEO({
 			? [
 					<meta
 						name="twitter:image:alt"
-						content="Triston Armstrong, Senior Software Engineer, father, husband, and builder of utility apps."
+						content="Triston Armstrong, Web Developer, father, husband, and builder of utility apps."
 					/>,
 				]
 			: []),
@@ -224,7 +224,7 @@ function generateJsonLd({
 					"@type": "Person",
 					"@id": "https://tristonarmstrong.com/#person",
 					name: siteName,
-					jobTitle: "Senior Software Engineer",
+					jobTitle: "Web Developer",
 					url: "https://tristonarmstrong.com",
 					image: "https://tristonarmstrong.com/avatar.webp",
 					sameAs: [
